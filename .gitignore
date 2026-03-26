@@ -1,0 +1,38 @@
+﻿# ========== UNITY ==========
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# ========== UNITY CACHE / GENERATED ==========
+MemoryCaptures/
+Recordings/
+
+# ========== UNITY IDE FILES ==========
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# ========== RIDER / IDE ==========
+.idea/
+.vs/
+*.csproj.DotSettings.user
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+
+# ========== OPTIONAL ==========
+*.apk
+*.aab
+*.unitypackage
